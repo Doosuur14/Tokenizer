@@ -1,0 +1,1889 @@
+operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating operating
+system system systems systems systems systems system system systems systems systems system systems system system system systems system system system systems system systems systems systems systems systems systems system system systems system systems system system system systems system system systems system systems system systems systems systems systems systems systems system systems system system system system system system systems systems systems systems systems system system systems systems systems systems system system systems system system system system systems system system systems system systems system system system system system system systems system system systems system system system system systems system systems systems systems system system system system system systems system system system system systems systems system systems system system system systems system systems system system system system system system system system system system system systems system system system system systems system systems system systems system systems systems systems system system system systems systems system systems system system system system systems systems system systems system systems systems system systems systems system systems systems systems system system systems systems system systems systems systems system system system system system system system system systems systems system systems systems system system systems systems systems system systems systems system systems system system systems systems system system system system system systems system system system system systems system systems systems system system system system system systems systems systems systems systems system systems system systems systems system systems system system system system system system system system systems system system system system system system system system system system system system system system systems system system systems system systems systems systems systems systems system systems system systems system systems systems systems system system system system system system system system system system systems system system system system system system system system
+wikipedia wikipedia wikipedia wikipedia wikipedia wikipedia wikipedia
+jump jump
+to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to
+content content contents contents contents contents contents contents contents contents
+main main main main main main main main main main main main main main main main main main main main
+menu menu menu menu
+move move move move move moves moves move move
+sidebar sidebar sidebar sidebar sidebar
+hide hide hide hide hide
+navigation navigation
+pagecontentscurrent pagecontentscurrent
+eventsrandom eventsrandom
+articleabout articleabout
+wikipediacontact wikipediacontact
+u us
+contribute contribute contribute
+helplearn helplearn
+editcommunity editcommunity
+portalrecent portalrecent
+changesupload changesupload changesupload
+filespecial filespecial
+page pages page page page page pages page
+search search search search search search
+appearance appearance appearance
+donate donate donate
+create create create create create create create
+account account account
+log log log
+in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in
+personal personal personal personal personal personal personal personal
+tool tools tools tools tools tools
+top top
+definition definition definition
+and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and
+purpose purpose purpose purpose purposes purpose purpose purpose
+type types types types types types type types type type types
+of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of
+toggle toggle toggle toggle toggle toggle toggle
+subsection subsection subsection subsection subsection
+multicomputer multicomputer multicomputer multicomputer multicomputer
+distributed distributed distributed distributed distributed distributed distributed distributed distributed distributed
+embedded embedded embedded embedded embedded embedded embedded embedded embedded embedded embedded embedded embedded
+real real real real real real real real real real real real
+time time time time time time time time time time time time time time time time time time time time time time time time time time time time time
+hypervisor hypervisor hypervisor hypervisor
+library library library library library libraries libraries library library libraries libraries libraries library library library library library
+history history history history history history history histories history history history
+microcomputer microcomputers microcomputers microcomputers microcomputers microcomputers microcomputers
+component components components components components component components components
+kernel kernel kernel kernel kernel kernel kernel kernel kernel kernel kernel kernel kernel kernel kernel kernel kernel kernel kernel kernel kernel kernel kernel kernel kernel kernel kernel kernel kernel kernel kernel kernel kernel kernel kernel kernel kernel kernel kernel kernel kernel kernel kernel kernel kernel
+program program programs programs programs programs program program programs program program program program program program programs program program program program program program program program program program program programs program program programs program programs programs program programs programs program program program program program programs programs program program program programs programs program program programs program program program program program
+execution execution execution execution execution execution execution
+interrupt interrupts interrupt interrupt interrupt interrupts interrupts interrupt interrupt interrupts interrupt interrupt interrupt interrupt interrupt interrupt interrupt interrupt interrupt interrupt interrupt interrupts interrupts interrupts interrupt interrupts interrupts interrupt interrupts interrupt interrupts interrupts interrupts interrupt interrupts interrupt interrupt interrupt interrupt interrupt interrupt interrupt interrupt interrupt interrupt interrupt interrupt interrupt interrupt interrupts interrupts interrupts interrupt interrupts interrupt interrupts interrupt interrupt interrupt interrupt interrupt interrupt interrupt interrupts interrupt interrupt interrupt
+software software software software software software software software software software software software software software software software software software software software software software software software software software software software software software software software software software software software software software software software software software software software software software software software software software software software
+signal signal signal signal signal signal signals signals signal signals signal signals signal signal
+hardware hardware hardware hardware hardware hardware hardware hardware hardware hardware hardware hardware hardware hardware hardware hardware hardware hardware hardware hardware hardware hardware hardware hardware hardware hardware hardware hardware hardware hardware hardware hardware hardware hardware
+input input input input input input input input input input input input input input input input
+output output output output output output output output output output output output output output output
+driver drivers drivers drivers drivers drivers drivers driver driver
+driven driven driven driven driven
+i i i i i i i i i i i i i i i i i
+o o o os os os os os o os os os os o o o o o o o o os os os o o o os os os o
+direct direct direct direct direct direct direct direct direct
+memory memory memory memory memory memory memory memory memory memory memory memory memory memory memory memory memory memory memory memory memory memory memory memory memory memory memory memory memory memory memory memory memory memory memory memory memory memory memory memory memory memory memory memory memory memory memory memory memory memory memory memory memory memory memory memory memory memory memory memory memory memory memory memory memory memory memory memory memory memory memory memory memory memory memory memory memory memory memory memory memory memory memory memory memory memory memory
+access access access access access access access access access access access access access access access access access access access access access access access access accesses access access access access access access access access access access access
+management management management management management management management management management management management management management management management management management
+virtual virtual virtual virtual virtual virtual virtual virtual virtual virtual virtual virtual virtual virtual virtual virtual virtual virtual virtual virtual virtual virtual
+concurrency concurrency concurrency concurrency concurrency concurrency concurrency
+file file file file file file file file files file file files file file files file file file file file file files files file file file file file files file file file file file file
+networking networking networking networking networking networking
+security security security security security security security security security security security security security security security security security security security security security security security security security security security security security
+user user users users users users user user users users user user user user user users user user users user user user users users users users users users user user user user user user users users users user users user user users user user user
+interface interface interface interface interfaces interface interface interface interface interface interface interface interface interface interface interface interface interface interface interface interface interface interface
+development development development development development development development development development development development development
+a as a a as as as a as a as as a a a a as a a as a as a a a a a a a a a as as a as a a as as a a a as a a a a a a as a as as a as a as a a a a a as as a a as a a a a a as as a a a a a as a a as a as a a a a a a a a a a a a a a as a a a a a a a a a a a a a a a a a a a a a a a a as a as a a a a a a a a as a a a a a a a as a a a a a a a as as a a a a a as a a a a a a a a a a a a a a a a a a a as as a a a as a a as a a a as a a a a a as as as a a as a a a a as a a a a as a a as a a as a a a a a as as a a a a as as a a a a a as as a a a a as a a a as a a a a a a a a a a a a a a a a a a a as a a a a a a as as as a a a a a a a a a a a a a a a a a a a a a a a a a a a
+hobby hobby hobby hobby hobby hobby hobby
+diversity diversity diversity diversity
+portability portability portability portability portability
+popular popular popular popular popular popular popular popular popular popular popular popular
+linux linux linux linux linux linux linux linux linux linux linux linux linux linux linux linux linux linux linux linux linux linux linux linux linux linux linux linux linux linux linux
+microsoft microsoft microsoft microsoft microsoft microsoft microsoft microsoft microsoft microsoft
+window windows windows windows windows windows windows windows windows window windows windows windows windows windows windows windows windows
+see see see see see see
+also also also also also also also also also also also also also also also also also also also also also also also
+note notes notes
+reference references references
+further further further further further
+reading reading reading
+external external external
+link links links links link link links link
+the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the
+table table table table table table table table table table table table
+language languages languages language language language language language language language language language languages
+ac ac acs
+hafrikaansalemannisch hafrikaansalemannisch
+aragon aragon
+s s s s s s s s s s s s s s s s s s s s s s s s s s s s s s s s s s s s s s s s s
+nglisc nglisc
+asturianuaz asturianuaz
+rbaycanca rbaycanca
+emait emait
+ka ka
+brezhonegbosanski brezhonegbosanski
+catal catal
+m m m ms m ms ms m m m
+ng ng ng ng ng ng ng
+d d d d d d d d
+e e e e e e e e e e e e e e e e
+tinakasz tinakasz
+bsczi bsczi
+cymraegdanskdeutschzazaki cymraegdanskdeutschzazaki
+emili emili
+n n n n n n
+rumagn rumagn
+lesperantoespa lesperantoespa
+oleestieuskara oleestieuskara
+suomiv suomiv
+rofran rofran
+aisnordfriiskfurlangaeilgegalego aisnordfriiskfurlangaeilgegalego
+ava ava
+hak hak
+k k
+fiji fiji
+hindihrvatskihornjoserbscemagyar hindihrvatskihornjoserbscemagyar
+interlinguabahasa interlinguabahasa
+indonesiainterlingueilokanoido indonesiainterlingueilokanoido
+slenskaitaliano slenskaitaliano
+jawa jawa
+qaraqalpaqshataqbaylit qaraqalpaqshataqbaylit
+ripoarischkurd ripoarischkurd
+latinal latinal
+tzebuergeschlingua tzebuergeschlingua
+franca franca
+novaligurelombardling novaligurelombardling
+la la
+lietuvi lietuvi
+latvie latvie
+umadhur umadhur
+malagasy malagasy
+minangkabau minangkabau
+bahasa bahasa
+melayumirand melayumirand
+plattd plattd
+tsch tsch
+nederlandsnorsk nederlandsnorsk
+nynorsknorsk nynorsknorsk
+bokm bokm
+loccitan loccitan
+p p p p p p p p p p p p p p p p p p p p p p p p p p p p p p p p p p p p p p p p p p p p p p p p p p p p p p p p p p p p p p p p p p p p p p p p p p p p p p p p p p p p p p p p p p p p p
+lzischpolskipiemont lzischpolskipiemont
+is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is
+portugu portugu
+sruna sruna
+simi simi
+rom rom
+sarduscots sarduscots
+davvis davvis
+megiellas megiellas
+srpskohrvatski srpskohrvatski
+simple simple simple simple
+englishsloven englishsloven
+ina ina
+sloven sloven
+inasoomaaligashqip inasoomaaligashqip
+srpskisundasvenskakiswahili srpskisundasvenskakiswahili
+l l l l
+nski nski
+tagalogtoki tagalogtoki
+ponat ponat
+rk rk
+tatar tatar
+uyghurche uyghurche
+zbekcha zbekcha
+v v v v v
+netoti netoti
+vi vi
+twalonwinaraywolof twalonwinaraywolof
+yor yor
+b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b
+g g g g g g g g
+isizulu isizulu
+edit edit edit edit edit
+articletalk articletalk
+english english english
+readview readview readview
+sourceview sourceview sourceview
+action actions action action
+general general general general general general
+what what what what what what what what
+hererelated hererelated
+filepermanent filepermanent
+linkpage linkpage
+informationcite informationcite
+this this this this this this this this this this this this this this this this this this this this this this this this this this this this
+pageget pageget
+shortened shortened
+url url
+print print
+export export
+download download
+pdfprintable pdfprintable
+version version version versions versions
+other other other other other other other other other other other other other other other other other other other other other other other other other other other other other other other other other other other
+project projects projects
+wikimedia wikimedia wikimedia wikimedia
+commonswikibookswikinewswikidata commonswikibookswikinewswikidata
+item item
+from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from
+free free free free free free free free
+encyclopedia encyclopedia
+that that that that that that that that that that that that that that that that that that that that that that that that that that that that that that that that that that that that that that that that that that that that that that that that that that that that that that that that that that that that that that that that that
+manages manages manages manages manages
+computer computer computer computer computer computer computers computers computer computer computers computer computer computer computers computer computer computers computers computer computer computers computer computers computer computer computer computer computer computer computer computer computer computers computer computer computer computers computer computer computers computer computers computer computer computer computer computer computer computer computers computers computer computers computer computers computer computer computer computer computer computer computer computer computer computer computer computer computer computer computer
+resource resources resources resources resources resources resources resource resources resources resources resource resources resources resources resource
+common common common common common common common common commons commons commons
+feature features features features feature features features features features features
+process process process processes process process process processes process process process process process process process process process processes process process process process process process process process process process process processes process process processes process process process process process process process process process process processes processes processes processes process process process process process process process process process process process process process
+device device devices devices devices devices devices devices devices devices devices device device devices devices device device device devices device device device device device device devices device device device devices devices device device device device
+vte vte
+an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an
+provides provides provides provides provides provides provides
+service services services services services services services service service service service service service services service
+for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for
+sharing sharing sharing
+schedule schedule schedules
+task tasks tasks tasks task task task
+efficient efficient efficient
+use use use use use use use use use use use use use use use use use use use use use use
+may may may may may may may may may may may may may may may may may may may may may may may may may may may may may may may
+include include include include include include include include include include include include include
+accounting accounting
+cost cost cost cost cost costs costs
+allocation allocation allocation
+processor processor processor processors processors processor processor processor processor
+mass mass
+storage storage storage storage storage storage storage storage storage storage
+peripheral peripherals peripheral
+function functions function functions function functions functions
+such such such such such such such such such such such such such such such such such such such such such such such
+act acts
+intermediary intermediary
+between between between between between between between between between between between between between between
+although although although although
+application application applications applications applications applications applications application applications application applications application applications applications applications application applications application application application applications application applications application application application application application application application application application applications application application applications application application application application applications applications application application applications application
+code code code code code code code code code code code code code code code code code code code code code
+usually usually usually usually usually usually
+executed executed executed executed
+directly directly directly directly directly directly directly
+by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by
+frequently frequently frequently
+make makes make makes make make
+call calls calls call calls call call call call call call call call calls call calls calls call call call
+or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or
+interrupted interrupted interrupted interrupted interrupted
+it it its its it it it it its it it it its its its it its it its it it it it it it it it it it it it it its it it its it it its its it its it it its it it
+are are are are are are are are are are are are are are are are are are are are are are are are are are are are are are are are are are are are are are are are are are are are are are are are are are are are are are are are are are are are are are are are are are
+found found
+on on on on on on on on on on on on on on on on on on on on on on on on on on on on on on on on on on on on on on on on on on on on on on on on on on on on on on
+many many many many many many many many many many many many many many
+contain contain contain
+cellular cellular
+phone phones phones
+video video video
+game game games
+console consoles console console consoles
+web web web
+server servers server servers servers servers
+supercomputer supercomputers supercomputer
+november november november november
+update update update
+android android android android android android android android android
+most most most most most most most most most most most most most most most most most most most most most most
+with with with with with with with with with with with with with with with with with with with with with with with with with with with with with with with with with with with with with with with with
+market market market market market
+share share share share share share share share share share share
+followed followed followed followed
+at at at at at at at at at at at at at at at at at at at at at
+io ios ios ios ios ios
+ipados ipados ipados ipados ipados
+macos macos macos macos macos
+mobile mobile mobile mobile mobile mobile mobile mobile
+smartphones smartphones smartphones smartphones smartphones smartphones
+while while while while while while while while
+desktop desktop desktop desktop desktop
+distribution distributions distribution distribution distributions
+dominant dominant dominant
+supercomputing supercomputing
+sector sectors
+specialized specialized specialized specialized
+class classes
+special special special special
+exist exist exist exist exist exist
+focused focused
+some some some some some some some some some some some
+have have have have have have have have have have have have have have have have have have
+low low
+requirement requirements requirements requirements
+light light
+weight weight
+others others others others
+higher higher higher
+require require require require require require
+installation installation installation
+come come come
+pre pre
+installed installed installed
+purchased purchased
+oem oem
+whereas whereas whereas
+run run run run run run runs run run run runs run runs run
+medium media media media media
+live live live live
+cd cd cd
+flash flash flash
+liveusb liveusb
+usb usb usb
+stick stick
+difficult difficult difficult difficult
+define define
+but but but but but but but but but but but but but but but but
+ha has has has has has has has has has has has has has has has has has has has has has has has has has has has has has
+been been been been been been been
+called called called called called called called called called called
+layer layer layer layers layers layers layers
+their their their their their their their their their their their their their
+always always
+running running running running running running running running running running running running running
+can can can can can can can can can can can can can can can can can can can can can can can can can can can can can can can can can can can
+well well well well well well well well
+two two two two two
+which which which which which which which which which which which which which which which which which which which which which which which which which which which which which which which which which which
+associated associated
+not not not not not not not not not not not not not not not not not not not not not not not not
+be be be be be be be be be be be be be be be be be be be be be be be be be be be be be be be be be be be be be be be be be be be be be
+part part part parts part parts part part
+all all all all all all all all all all all all all all all all all all all
+there there there there there there there there there there there there there there there
+three three three
+fulfills fulfills
+allocate allocate
+different different different different different different different different different different different different different
+deciding deciding
+when when when when when when when when when when when when when when when when when when when when when when
+they they they they they they they they they they they they
+will will will will will will will will will will will will will will will will will will
+receive receive receive
+central central central central central
+processing processing processing processing processing processing processing processing
+unit unit unit unit unit unit
+cpu cpu cpu cpus cpus cpus cpu cpus cpu cpu cpu cpu cpu cpu cpu cpu cpus cpu cpu cpu cpu cpu cpu cpu cpu cpu cpu cpu cpu cpu cpus cpus cpu cpus cpu cpu cpu cpu cpu
+space space space space space space space space space space
+modern modern modern modern modern modern modern modern modern modern
+often often often often often often often often often often often often often often often often
+want want
+several several several several several
+once once
+order order order orders
+ensure ensure ensure ensure
+one one one one one one one one one one one one one one one
+cannot cannot cannot cannot cannot
+monopolize monopolize monopolize monopolize
+limited limited limited limited limited limited
+give gives gives
+each each each each each each each each each each each each each each each each each
+either either either either either either
+must must must must must must
+isolate isolate
+protect protect protect
+them them them them them them them them them
+error errors errors error error error error error error errors
+vulnerability vulnerabilities vulnerabilities vulnerabilities vulnerabilities vulnerabilities vulnerabilities vulnerabilities vulnerabilities
+another another another another another another another another another another another another another another another another another another
+enable enable enable enable
+communication communications
+provide provide provide provide provide provide provide
+abstract abstracts
+detail details details details details
+accessing accessing accessing accessing accessing accessing
+physical physical physical
+thing things things things
+easier easier
+programmer programmers programmer programmers programmers programmers
+virtualization virtualization virtualization
+enables enables enables enables enables enables
+mask mask
+example example examples example example example examples example example examples example example
+illusion illusion
+nearly nearly nearly
+unlimited unlimited unlimited
+exceeds exceeds
+actual actual actual
+network network network network network network network network network networks network network network network network network network
+disk disk disk disk disk disk disk disks disks disk
+without without without without without without
+needing needing needing
+rewritten rewritten rewritten
+varies varies
+greatly greatly
+functionality functionality functionality functionality
+up up up up up up
+great great
+majority majority
+multiprocessor multiprocessors multiprocessors multiprocessor
+multiple multiple multiple multiple multiple multiple multiple multiple multiple multiple multiple multiple multiple multiple multiple
+cluster cluster
+own own own own own own own
+multicomputers multicomputers multicomputers
+were were were were were
+developed developed developed
+because because because because because because because because
+large large large large large large large
+engineer engineer
+prohibitively prohibitively
+expensive expensive expensive
+universal universal
+cloud cloud cloud cloud
+computing computing computing computing computing computing computing computing computing computing computing computing computing computing computing computing computing computing
+size size size size size
+machine machine machines machine machine machines machine machine machine machine machines machine machine
+needed needed needed
+need need need need need need needs need needs needs need need needs
+send send send send
+message messages message message messages
+good good
+performance performance performance performance performance performance performance performance performance performance performance
+these these these these these these these
+minimize minimize minimize
+copying copying copying
+packet packets packet
+newer newer
+multiqueue multiqueue
+separating separating separating
+group groups group group group
+into into into into into into into into into into into into
+separate separate separate separate separate separate separate
+queue queues queue queue queue queue queue
+reduce reduce reduce reduce reduce reduce reduce
+support support support support support support support support support support supports supports support support supports support
+more more more more more more more more more more more more more
+concurrent concurrent concurrent
+technique technique techniques
+remote remote remote remote
+belonging belonging
+procedure procedure procedure procedures
+where where where where where where
+shared shared shared shared
+us uses uses uses uses uses uses
+generate generate generate generate generate generate
+doe does does does
+physically physically
+distinct distinct
+networked networked
+might might might might might might might might might might
+unlike unlike unlike unlike
+dispersed dispersed
+anywhere anywhere
+world world world
+middleware middleware middleware
+additional additional additional
+used used used used used used used used used used used used used used used used used used used used
+improve improve
+consistency consistency consistency
+similarly similarly similarly similarly
+true true
+designed designed designed designed designed designed designed
+whether whether whether
+internet internet
+object objects object objects objects object object object
+connected connected connected
+household household
+appliance appliances appliances appliance
+distinguishing distinguishing
+factor factor
+do do do do do dos dos dos dos dos do
+load load loads
+consequently consequently
+protection protection protection protection protection protection protection protection protection protection protection protection protection protection
+enabling enabling enabling
+simpler simpler
+design designs designs design design design design design design design design design design design design
+very very very
+small small small small small
+less less less less less less less
+than than than than than than than than than than than
+kilobyte kilobytes
+smallest smallest
+smart smart smart
+card cards cards
+qnx qnx
+vxworks vxworks
+extra extra
+riot riot
+tinyos tinyos
+guarantee guarantees
+event events event event event events events event event event event events event
+data data data data data data data data data data data data data data data data data data data data data data data data
+specific specific specific specific specific specific
+moment moment
+hard hard hard hard hard hard
+exact exact exact exact
+timing timing timing
+manufacturing manufacturing
+avionics avionics
+military military
+similar similar similar similar similar
+soft soft
+occasional occasional
+missed missed
+acceptable acceptable
+category category categories categories category category categories category
+includes includes includes includes
+audio audio
+multimedia multimedia multimedia
+sufficiently sufficiently
+just just just
+no no no no no no no no no no no no no no no no
+ecos ecos
+emulates emulates
+word words word word word word word
+operates operates
+much much much much much much much much much much
+possible possible possible
+like like like like like like like like like like
+wa was was was was was was was was was was was was was was was was
+paused paused
+saved saved saved saved
+resumed resumed
+making making making making making
+useful useful
+research research research research
+debugging debugging debugging
+enhance enhance
+even even even even even
+if if if if if if if if if if if if
+compatible compatible compatible
+base base
+libos libos
+typical typical
+provided provided
+form form form form
+composed composed composed composed
+single single single single single single single single single
+configuration configuration configuration
+construct construct
+unikernel unikernel unikernel
+only only only only only only only only only only only
+absolute absolute absolute
+necessary necessary necessary
+piece pieces pieces
+extracted extracted
+bound bound bounds
+together together together
+address address address address address address address addresses address address address address
+image image image image
+deployed deployed
+environment environments environment environment environment environment
+separated separated
+domain domains domains domains domain
+least least least least
+conceptually conceptually
+so so so so so so so so
+prevent prevent prevent
+interference interference interference
+accessed accessed accessed
+via via via via via via
+potentially potentially potentially potentially potentially
+inlining inlining
+based based based based based based
+compiler compiler compiler
+threshold thresholds
+usual usual
+overhead overhead overhead overhead
+context context context context context context context context context context
+switch switches switch switch switch switch switch switch switch switch
+way way way ways ways way
+os oses
+negligible negligible
+mode mode mode mode modes mode mode mode mode mode mode mode mode
+switching switching switching switching switching
+add add add add
+indirect indirect indirect
+pollution pollution pollution pollution
+important important important important important
+structure structures structures structures structures structures
+cache caches cache
+instruction instruction instructions instruction instruction instruction instructions instruction instructions instruction instructions instructions instructions instructions instruction
+pipeline pipeline
+affect affects affect affects
+both both both both both both both both
+article article article article article article article article article article article article articles articles articles articles
+ibm ibm ibm ibm ibm ibm ibm ibm ibm ibm
+model model model model model model
+operator operator operator operator operators
+terminal terminal terminals
+communicate communicate communicate communicate
+first first first first first first first first
+late late
+programmed programmed programmed
+plugboard plugboards
+inputted inputted
+punch punch
+programming programming programming programming programming programming programming programming programming programming programming programming programming programming programming
+after after after after after after
+introduction introduction
+transistor transistor
+mid mid
+mainframe mainframes mainframes
+began began began
+built built
+still still still still still still
+professional professional
+who who who who who who
+manually manually
+would would would would would would
+scheduling scheduling scheduling scheduling scheduling
+had had had had had had
+rudimentary rudimentary
+fortran fortran
+monitor monitor
+fm fms
+ibsys ibsys
+introduced introduced introduced introduced
+series series
+intercompatible intercompatible
+ran ran
+same same same same same same same same same same
+consisted consisted
+million millions
+line lines line line line line line line line line line
+assembly assembly assembly assembly
+thousand thousands
+bug bugs bugs bugs
+multiprogramming multiprogramming multiprogramming
+job job job jobs job job job
+blocked blocked
+waiting waiting waiting waiting
+operation operation operation operation operation operation operations operations operation operations
+complete complete
+holding holding
+required required required required required
+partitioning partitioning
+safeguard safeguards
+against against against against
+allocated allocated allocated allocated allocated allocated
+around around around around around
+teleprinter teleprinters
+could could could could
+simultaneously simultaneously simultaneously simultaneously
+multics multics multics multics
+intended intended
+allow allow allow allow allow allow
+hundred hundreds
+despite despite despite
+adoption adoption
+considered considered
+precursor precursor
+unix unix unix unix unix unix unix unix unix unix unix unix unix unix unix unix unix unix
+originated originated
+source source source source source source source source source source source
+available available available available available available available available
+became became became became
+basis basis
+incompatible incompatible
+successful successful
+t t
+university university university
+california california
+berkeley berkeley
+bsd bsd bsd bsd
+increase increase increase increase
+compatibility compatibility compatibility
+ieee ieee
+released released
+posix posix posix
+standard standard standards standard
+apis apis
+supported supported supported
+minix minix minix
+stripped stripped
+down down down
+educational educational educational
+inspired inspired
+commercially commercially
+since since since since since
+controller controllers controller controller controller
+intel intel intel intel
+microchip microchips
+widespread widespread widespread
+center centers
+command command command command command command commands command command
+graphical graphical graphical graphical graphical
+macintosh macintosh macintosh
+invention invention
+scale scale scale
+integration integration integration
+enabled enabled enabled
+production production
+initially initially initially
+five five
+year years years
+cp cp
+control control controls control control control control control control control control control control control control control control control control control control control
+later later later later later later later
+bought bought
+sold sold
+pc pc pc pc
+branded branded
+widely widely widely widely
+increased increased
+sophistication sophistication
+borrowing borrowing borrowing
+gui gui gui gui gui guis guis guis gui gui
+apple apple
+proved proved
+friendly friendly
+text text text text text
+earlier earlier
+success success
+prompted prompted
+overlay overlay
+stand stand
+alone alone
+nt nt
+vax vax
+vms vms
+legal legal legal legal
+settlement settlement
+paid paid
+st st
+century century century
+continues continues
+especially especially especially
+enterprise enterprise enterprise enterprise enterprise
+symbian symbian
+being being
+usurped usurped
+blackberry blackberry
+iphones iphones
+open open open open open open open open open
+c c c c c c c c c c c c c c c c cs
+bionic bionic
+partially partially partially partially
+various various various
+cohesively cohesively
+de de de
+facto facto
+obsoletion obsoletion
+interact interact interact interact
+key key key key key key
+improving improving
+reliability reliability reliability reliability
+keeping keeping
+isolated isolated
+limiting limiting
+power power powers power power power
+malicious malicious malicious malicious
+protecting protecting protecting
+private private private
+ensuring ensuring ensuring
+check checks checks
+executing executing executing
+unrestricted unrestricted
+subject subject
+connects connects
+obeying obeying
+rule rules
+set set set sets set set set set set
+simplify simplify simplify
+typically typically typically typically typically
+involves involves
+creation creation
+assigns assigns
+establishes establishes
+priority priority priorities priority
+multi multi multi
+tasking tasking
+binary binary
+initiate initiates
+then then then then then then then
+interacts interacts
+however however however however however
+request request request request requests
+execute execute execute execute execute
+within within within
+subroutine subroutine
+thread thread threads threads threads threads thread thread thread thread thread thread thread threads thread threads thread threads threads threads thread
+attach attach
+facility facilities
+successor successors
+known known known known known known
+abort abort aborts
+exception exception exception exception exceptions exceptions
+fault fault fault fault fault fault faults fault fault fault
+trap trap traps traps trap trap
+react react
+cause cause cause causes causes cause cause causes cause
+flow flow flow flow flow
+change change change change
+away away away
+currently currently currently currently currently currently currently currently
+handler handler handler handler
+routine routine routine routines routine routine
+isr isr
+how how how how how
+vary vary vary
+architecture architecture architecture architecture architecture architecture architecture architectures architecture architecture architecture
+behave behave
+transfer transfer transfer transfer transfers transfers
+save save
+state state state state state state state state state state state
+restore restore
+serviced serviced
+occurred occurred occurred occurred occurred occurred occurred
+contrast contrasts
+normally normally normally
+occurring occurring
+expected expected
+slice slice slice slice
+occur occur
+perform perform perform perform perform perform
+timer timer
+go go
+off off
+few few few
+second seconds
+case case case cases case cases
+too too too too
+algorithm algorithm algorithms algorithm algorithms algorithm
+take take takes takes takes takes
+long long
+condition conditions conditions
+malformed malformed
+division division
+zero zero
+invalid invalid
+modify modify modify
+behavior behavior
+pressing pressing
+character character character character character characters
+terminate terminate
+x x x x x
+int int int int
+syntax syntax syntax syntax syntax
+offset offset offset
+number number number number number numbers number number
+hexadecimal hexadecimal
+format format format
+vector vector vector vector
+kill kill kill
+pid pid pid
+signum signum signum
+identifier identifier
+receiving receiving
+mnemonic mnemonic
+sent sent sent sent
+abrasive abrasive
+name name name names names
+chosen chosen
+early early early
+implementation implementations implementation implementation
+terminated terminated
+inform inform
+occurrence occurrence
+asynchronous asynchronous
+asynchronously asynchronously asynchronously
+reason reason reasons
+solves solves
+variation variation
+classic classic
+reader reader reader
+writer writer writer
+problem problem problem
+receives receives receives
+pipe pipe pipe
+shell shell shell
+stream stream stream
+alpha alpha alpha
+bravo bravo bravo
+write write write write write write
+computation computation computation
+ready ready ready ready
+sleep sleep
+wait wait wait
+moved moved moved
+soon soon
+read read read read read read read
+coordinate coordinate
+piping piping
+classified classified classified
+finish finishes finish finishes
+out out out out out out
+executes executes executes
+illegal illegal
+alarm alarm
+aborted aborted
+keyboard keyboard keyboard keyboard
+tracing tracing
+alert alert
+slower slower
+therefore therefore
+slow slow
+instead instead instead instead
+implement implement
+completion completion
+avoiding avoiding avoiding
+polling polling
+busy busy
+costing costing
+significant significant significant
+amount amount amount
+dma dma dma dma
+bypass bypass
+bus bus bus bus bus bus
+section section section section section sections
+expansion expansion expansion expansion
+you you you you you
+help help help help help help
+requestadding requestadding requestadding requestadding
+missing missing missing missing
+information information information information information information information information information information information information information information information information information
+january january january january january
+april april april april april april
+appears appears
+immediately immediately immediately immediately
+screen screen screen
+likewise likewise
+mouse mouse mouse mouse
+cursor cursor
+across across
+keystroke keystroke
+movement movement
+generates generates
+occurs occurs occurs
+every every every every
+transmitted transmitted
+drive drives drives drives drive drive
+solid solid solid solid
+magnetic magnetic magnetic
+tape tape tape
+rate rate
+high high high high
+enough enough enough
+interrupting interrupting
+byte byte byte byte
+transferred transferred transferred transferred
+having having
+independently independently
+channel channel channels
+delivered delivered
+block block block block block block blocks block block blocks block block
+following following following
+register registers register register register register registers registers registers register register registers register registers
+including including including including
+counter counter counter counter counter counter counter counter
+entry entry
+status status status status status status
+maintains maintains
+keep keep
+track track track
+field field
+place place place place
+buffer buffer buffer buffer buffer
+predetermined predetermined predetermined
+integer integer integer integer integer
+begin begin begins
+writing writing writing writing writing writing writing writing writing
+next next next next next
+normal normal normal
+asserting asserting
+onto onto onto onto
+upon upon
+accepting accepting
+push push push
+stack stack stack stack stack stack stack stack stack stack
+alternatively alternatively
+placed placed
+extract extract
+back back back back
+expired expired
+pop pop pop pop
+now now now
+reset reset
+resume resume resumes
+among among among
+responsible responsible
+managing managing managing
+ensures ensures
+interfere interfere
+already already already already
+independent independent
+cooperative cooperative cooperative cooperative cooperative
+assumes assumes
+voluntary voluntary
+manager manager
+exceed exceed exceed
+almost almost
+never never
+seen seen seen
+anymore anymore
+fails fails
+affected affected
+overwritten overwritten
+virus viruses
+purposefully purposefully
+alter alter
+itself itself
+misbehaved misbehaved
+crash crash crash crash crash crash
+limit limit limit
+method methods methods methods method
+segmentation segmentation segmentation segmentation segmentation segmentation segmentation
+paging paging paging paging paging paging
+level level level levels level level
+mmu mmu
+certain certain
+protected protected protected protected
+specify specify
+should should should
+attempt attempts attempts
+trigger trigger trigger
+re re
+enter enter
+supervisor supervisor
+placing placing placing
+charge charge
+violation violation violation
+seg seg
+short short short
+assign assign
+meaningful meaningful
+result result
+sign sign
+misbehaving misbehaving
+generally generally generally
+resort resorts
+terminating terminating
+offending offending
+report reports
+through through through
+me me mes
+easily easily
+circumvent circumvent
+produced produced
+indicating indicating
+anyway anyway
+trick trick
+using using using using using using
+scattered scattered
+ram ram ram ram
+continuous continuous
+chunk chunk
+addressing addressing
+mean means means means
+choose choose
+any any any any any any any
+given given given
+allowing allowing
+location locations location
+try tries try
+accessible accessible accessible
+nonetheless nonetheless
+kind kind
+detects detects
+adjusts adjusts
+range range range
+triggered triggered
+granting granting granting
+requested requested requested
+discretionary discretionary
+over over over over over
+particular particular
+stored stored stored stored
+yet yet
+temporarily temporarily
+swapping swapping
+area area area
+contains contains
+swapped swapped
+exchanged exchanged
+demand demand demand
+perception perception
+larger larger larger
+really really
+multitasking multitasking multitasking multitasking multitasking multitasking multitasking
+refers refers
+ability ability
+carry carry
+virtually virtually
+splitting splitting
+work work work work work works
+suspends suspends
+controlling controlling
+during during during
+suspended suspended
+new new new new new new new new
+loaded loaded
+historically historically
+until until
+relinquished relinquished
+preemptive preemptive preemptive preemptive preemptive preemptive
+id id
+heap heap
+thus thus thus thus
+parallelism parallelism
+speed speed speeds
+depending depending
+concurrently concurrently
+organize organize
+sort sort
+directory directories directories directories directory directory directories directory
+folder folders folders folder
+permanent permanent permanent permanent permanent
+twenty twenty
+volatile volatile volatile
+dynamic dynamic dynamic
+random random
+dram dram
+failure failure failure failures
+non non non
+cheaper cheaper
+per per per per
+magnitude magnitude
+longer longer
+technology technologies technology
+consisting consisting
+store stores store store
+electrical electrical
+circuit circuits circuit circuit
+latter latter
+faster faster
+durable durable
+abstraction abstraction abstractions abstraction
+human human human human human human
+readable readable readable
+filename filenames filenames
+metadata metadata metadata metadata
+amortization amortization
+checksum checksums checksums checksums
+identify identify
+corruption corruption corruption corruption
+named named
+collection collections
+arbitrary arbitrary
+list list lists lists list list list
+path path path
+root root
+subdirectory subdirectories
+divided divided
+punctuation punctuation
+relative relative
+defines defines
+sometimes sometimes sometimes sometimes
+wrapped wrapped
+delete delete
+close close
+carried carried
+behalf behalf
+effort efforts
+latency latency
+storing storing storing
+recently recently
+prefetching prefetching
+asked asked
+modification modification
+dictionary dictionary dictionary
+map maps map
+convert convert
+find find find
+index index index
+implemented implemented implemented implemented
+tree tree
+separately separately
+commonly commonly commonly
+bitmap bitmap
+maximize maximize
+periodically periodically
+reorganize reorganize
+fragmentation fragmentation
+maintaining maintaining
+face face
+concern concern
+protocol protocols protocol protocol protocol
+atomic atomic
+leave leave leave
+written written written written written written
+inconsistent inconsistent
+point point
+addressed addressed
+redundant redundant redundant
+raid raid
+array array
+inexpensive inexpensive
+detect detect detect
+corrupted corrupted
+backup backups
+recover recover recover
+background background
+tcp tcp
+ip ip
+those those those those
+seeking seeking
+rest rests
+achieving achieving achieving
+cia cia
+triad triad
+confidentiality confidentiality
+unauthorized unauthorized unauthorized
+integrity integrity integrity integrity
+availability availability
+remains remains
+authorized authorized
+denial denial
+attack attack attack attacks
+isolating isolating
+simplicity simplicity simplicity
+surface surface
+locking locking
+default default default
+checking checking checking checking
+authorization authorization
+principle principle principles principles principles
+authority authority authority
+minimum minimum
+privilege privilege privilege privileges
+essential essential essential
+performing performing
+separation separation
+reducing reducing
+secure secure secure secure
+isolation isolation
+monolithic monolithic monolithic
+vulnerable vulnerable
+compromised compromised
+microkernels microkernels
+consequence consequences
+breach breach
+unikernels unikernels unikernels
+approach approach approach
+improves improves
+minimizing minimizing
+potential potential
+exploitation exploitation
+caused caused caused caused
+overflow overflow
+lack lack
+optimization optimizations
+compromise compromise
+instance instances
+deliberately deliberately
+implanting implanting
+door doors
+hampered hampered
+increasing increasing
+complexity complexity complexity complexity
+resulting resulting
+inevitability inevitability
+formal formal formal formal
+verification verification
+feasible feasible
+developer developers developers developers developers developers developer developer developers
+hardening hardening
+layout layout
+randomization randomization
+restriction restrictions restrictions
+transparent transparent
+governance governance
+strive strive
+collaboratively collaboratively
+eliminate eliminate
+review review
+expunge expunge
+andrew andrew andrew andrew andrew andrew andrew andrew andrew andrew
+tanenbaum tanenbaum tanenbaum tanenbaum tanenbaum tanenbaum tanenbaum tanenbaum tanenbaum tanenbaum tanenbaum tanenbaum tanenbaum tanenbaum tanenbaum tanenbaum tanenbaum tanenbaum tanenbaum tanenbaum tanenbaum tanenbaum tanenbaum tanenbaum tanenbaum tanenbaum tanenbaum tanenbaum tanenbaum tanenbaum tanenbaum tanenbaum tanenbaum tanenbaum tanenbaum tanenbaum tanenbaum tanenbaum tanenbaum tanenbaum tanenbaum tanenbaum tanenbaum tanenbaum tanenbaum tanenbaum tanenbaum tanenbaum tanenbaum tanenbaum tanenbaum tanenbaum tanenbaum tanenbaum tanenbaum tanenbaum tanenbaum tanenbaum tanenbaum tanenbaum tanenbaum tanenbaum tanenbaum tanenbaum tanenbaum tanenbaum tanenbaum
+advises advises
+releasing releasing
+arguing arguing
+prevents prevents
+trust trust
+secrecy secrecy
+relying relying
+unreliable unreliable
+practice practice practice
+obscurity obscurity
+ui ui
+interaction interaction interaction interaction
+typed typed
+visual visual
+combination combination combination
+icon icon icons
+pointer pointer
+element elements elements
+wimp wimp
+tablet tablet tablets
+workstation workstations workstations
+trackpad trackpad
+touchscreen touchscreen
+coder coders
+prefer prefer
+complex complex complex complex
+plain plain plain
+preferred preferred
+easy easy easy
+hobbyist hobbyist hobbyist hobbyist
+whose whose
+derived derived
+existing existing existing
+active active
+homebrew homebrew
+board board board
+powered powered
+microprocessor microprocessor
+entirely entirely
+concept concepts concepts concept concepts concepts concepts concepts concepts concepts concepts concepts concepts concepts
+commence commence
+modeling modeling modeling modeling
+her her
+his his
+unstructured unstructured
+individual individuals
+interest interests
+syllable syllable
+templeos templeos
+ported ported
+differently differently
+meaning meaning meaning
+argument arguments
+etc etc
+requiring requiring
+adapted adapted
+changed changed
+otherwise otherwise
+maintained maintained
+supporting supporting supporting supporting
+avoided avoided
+platform platforms platform
+java java java
+qt qt
+borne borne
+adaptation adaptation
+vendor vendors
+adopt adopt adopt
+commonality commonalities
+porting porting
+usage usage usage
+comparison comparison comparison comparison comparison
+october october october october
+under under under under
+gnu gnu
+public public
+license license license
+gpl gpl
+derivative derivatives
+legally legally
+release release releases
+emphasizing emphasizing
+basic basic
+combined combined
+redundancy redundancy
+microkernel microkernel microkernel
+full full full
+suite suite
+employing employing
+minimalist minimalist
+flexible flexible flexible
+mb mb
+utility utilities
+option option
+closely closely
+become become
+due due due due due
+popularity popularity
+lesser lesser
+extent extent
+watch watches
+automotive automotive
+dashboard dashboards
+airplane airplane
+seatbacks seatbacks
+medical medical
+home home home
+oriented oriented oriented oriented
+descriptor descriptor descriptor
+specified specified
+elvis elvis
+cathy cathy
+ida ida
+owner owner
+proprietary proprietary
+laptop laptops
+xbox xbox
+extensibility extensibility
+international international international
+energy energy energy
+efficiency efficiency efficiency
+executive executive
+ntfs ntfs
+master master
+represented represented
+record record
+authentication authentication
+token token
+added added added
+dbos dbos
+interruptible interruptible
+pioneer pioneers
+science science science science
+glossary glossary glossaries
+term terms terms terms terms terms terms terms terms
+microcontroller microcontroller
+lisp lisp
+commander commander
+timeline timeline timeline
+sysenter sysenter sysenter
+invoke invoke
+selected selected
+visit visit visit
+http https https
+wiki wiki
+osdev osdev
+org org org
+sigint sigint
+sigsegv sigsegv
+sigbus sigbus
+chip chip chip
+smaller smaller
+motherboards motherboards
+additionally additionally
+scsi scsi
+rdma rdma
+inaccessible inaccessible
+refer refer refer
+segment segment segments
+backing backing
+restricted restricted
+ring ring ring
+stalling stallings stallings
+internals internals
+pearson pearson pearson pearson pearson
+prentice prentice prentice prentice prentice prentice prentice prentice prentice prentice prentice prentice prentice
+hall hall hall hall hall hall hall hall hall hall hall hall hall
+dhotre dhotre
+technical technical
+publication publications
+worldwide worldwide
+statcounter statcounter
+global global global
+stats stats
+retrieved retrieved retrieved retrieved retrieved retrieved retrieved retrieved retrieved retrieved retrieved retrieved retrieved retrieved retrieved retrieved retrieved
+december december december december december december
+silberschatz silberschatz silberschatz silberschatz silberschatz silberschatz silberschatz silberschatz silberschatz silberschatz silberschatz silberschatz silberschatz silberschatz silberschatz silberschatz silberschatz silberschatz silberschatz silberschatz silberschatz silberschatz silberschatz silberschatz silberschatz
+abraham abraham abraham abraham abraham abraham abraham abraham abraham abraham
+galvin galvin galvin galvin
+peter peter peter peter
+gagne gagne gagne gagne
+greg greg greg greg
+vii vii
+seventh seventh
+edition edition edition edition edition edition edition edition edition edition edition edition edition edition edition edition edition edition
+book book book books
+wiley wiley wiley wiley
+isbn isbn isbn isbn isbn isbn isbn isbn isbn isbn isbn isbn isbn isbn isbn isbn isbn isbn isbn isbn isbn isbn isbn isbn isbn isbn isbn isbn isbn isbn isbn isbn isbn
+archived archived archived archived archived archived archived archived archived archived archived
+original original original original original original original original original original original
+june june june june
+february february february february february
+cite cite
+website website
+ignored ignored ignored
+rwth rwth rwth
+aachen aachen aachen
+institute institute
+automation automation automation
+www www
+eonerc eonerc
+bos bos bos bos bos bos bos bos bos bos bos bos bos bos bos bos bos bos bos bos bos bos bos bos bos bos bos bos bos bos bos bos bos bos bos bos bos bos bos bos bos bos bos bos bos bos bos bos bos bos bos bos bos bos bos bos bos bos bos
+anderson anderson anderson anderson anderson anderson anderson anderson anderson anderson anderson anderson anderson anderson anderson anderson anderson anderson anderson anderson anderson anderson anderson anderson anderson anderson anderson anderson anderson anderson anderson anderson anderson
+dahlin dahlin dahlin dahlin dahlin dahlin dahlin dahlin dahlin dahlin dahlin dahlin dahlin dahlin dahlin dahlin dahlin dahlin dahlin dahlin dahlin dahlin dahlin dahlin dahlin dahlin dahlin dahlin dahlin dahlin dahlin dahlin dahlin
+et et et et et et et et et et et et et et et
+al al al al al al al al al al al al al al al
+pp pp pp pp pp pp pp pp pp pp pp pp pp pp pp pp pp pp pp pp pp pp pp pp pp pp pp pp pp pp pp pp pp pp pp pp pp pp pp pp pp pp pp pp pp pp pp pp
+madhavapeddy madhavapeddy
+anil anil
+scott scott
+david david david
+j j j j
+rise rise rise
+compiled compiled
+safe safe
+framework framework framework
+acm acm acm acm acm
+vol vol
+york york
+ny ny
+usa usa
+doi doi doi doi
+issn issn issn
+august august august august august august
+build build
+unikraft unikraft
+your your
+sigarch sigarch
+september september september september september
+march march march march
+soares soares
+livio livio
+baldini baldini
+stumm stumm
+michael michael michael michael michael michael michael michael
+flexsc flexsc
+osdi osdi
+th th th
+usenix usenix usenix
+symposium symposium
+synchronous synchronous
+negatively negatively
+impact impacts impact
+intensive intensive
+workload workloads
+interestingly interestingly
+motivating motivating
+quantifies quantifies
+figure figure
+depicts depicts
+cycle cycles cycles cycle cycles
+spec spec
+benchmark benchmarks
+xalan xalan
+before before before
+pwrite pwrite
+drop drop
+ipc ipc ipc ipc
+return returns returns
+previous previous
+we we
+show show
+degradation degradation
+mainly mainly
+arpaci arpaci arpaci
+dusseau dusseau dusseau
+remzi remzi
+andrea andrea
+july july july july
+kerrisk kerrisk kerrisk kerrisk kerrisk kerrisk
+starch starch starch starch starch starch starch
+press press press press press press press
+notification notification
+described described
+hyde hyde
+randall randall
+chapter chapter chapter
+seventeen seventeen
+art art art
+something something
+expanded expanded expanded expanded
+scope scope
+family family
+confusion confusion
+surrounding surrounding
+introducing introducing
+indeed indeed
+manufacturer manufacturers
+describe describe
+phenomenon phenomena
+discusses discusses
+unfortunately unfortunately
+clear clear
+consensus consensus
+author authors
+structured structured structured structured structured structured structured structured
+organization organization organization organization organization organization organization organization organization organization
+third third third third third third third third
+stop stops
+performs performs
+appropriate appropriate
+finished finished
+fourth fourth fourth fourth fourth fourth fourth fourth
+addison addison addison addison addison addison addison addison addison addison addison
+wesley wesley wesley wesley wesley wesley wesley wesley wesley wesley wesley
+preserve preserves
+determines determines
+determine determine
+taken taken
+requires requires
+saving saving
+old old
+loading loading
+sending sending
+analogous analogous
+predict predict
+exactly exactly
+arrive arrive
+exceeded exceeded
+ia ia
+manual manual manual
+pdf pdf pdf pdf pdf pdf pdf pdf pdf pdf pdf
+corporation corporation corporation corporation
+bach bach
+maurice maurice
+haviland haviland haviland haviland
+keith keith keith keith
+salama salama salama salama
+ben ben ben ben
+publishing publishing publishing publishing publishing publishing
+company company company company
+eighth eighth
+pic pic
+handbook handbook
+pdp pdp pdp
+digital digital digital digital digital digital
+equipment equipment equipment
+f f f
+william william
+delhi delhi
+india india
+richet richet richet richet
+bouaynaya bouaynaya bouaynaya bouaynaya
+berntsso berntsso
+strand strand strand
+warg warg warg
+sfn sfn sfn
+target target target
+citerefberntssostrand citerefberntssostrand
+nwarg nwarg
+holwerda holwerda
+thom thom
+my my
+yours yours
+news news
+vaughan vaughan
+nichols nichols
+steven steven
+linus linus
+torvalds torvalds
+prepares prepares
+zdnet zdnet
+thomas thomas
+recursive recursive
+auslander auslander
+larkin larkin
+scherr scherr
+evolution evolution
+mv mvs
+journal journal journal
+rd rd
+berntsson berntsson
+petter petter
+sainio sainio
+lars lars
+fredrik fredrik
+evaluation evaluation evaluation
+safety safety safety
+critical critical
+springer springer
+deitel deitel deitel
+harvey harvey
+paul paul
+choffnes choffnes
+bic bic
+lubomur lubomur
+shaw shaw
+alan alan
+avi avi
+john john
+son sons
+brien brien
+marakas marakas
+ed ed ed ed
+mcgraw mcgraw
+hill hill
+irwin irwin
+lev leva
+alberto alberto
+maggio maggio
+martina martina
+papadopoulos papadopoulos
+alessandro alessandro
+vittorio vittorio
+terraneo terraneo
+federico federico
+iet iet
+jean jean
+loup loup
+wafa wafa
+understanding understanding
+empirical empirical
+analysis analysis analysis analysis analysis analysis
+syst syst
+sim sim
+herbert herbert
+look look
+wiktionary wiktionary
+related related
+wikiversity wikiversity
+learning learning
+about about about
+vteoperating vteoperating
+systemsgeneral systemsgeneral
+forensic forensic
+engineering engineering engineering engineering
+variant variants
+kernelarchitectures kernelarchitectures
+exokernel exokernel
+hybrid hybrid
+multikernel multikernel
+vkernel vkernel
+rump rump
+loadable loadable
+module module
+managementconcepts managementconcepts
+schedulingalgorithms schedulingalgorithms
+fixed fixed
+multilevel multilevel
+feedback feedback
+round round
+robin robin
+shortest shortest
+boot boot
+loader loader
+defragmentation defragmentation
+attribute attribute
+inode inode
+partition partition
+api api
+hal hal
+cli cli
+pxe pxe
+vtecomputer vtecomputer
+sciencethis sciencethis
+template template
+follows follows
+roughly roughly
+classification classification
+systemhardware systemhardware
+printed printed
+integrated integrated integrated
+soc soc
+consumption consumption
+green green
+electronic electronic electronic electronic
+acceleration acceleration
+systemsorganization systemsorganization
+computational computational computational computational computational computational computational computational computational computational computational computational computational
+dependability dependability
+cyber cyber
+tolerance tolerance
+wireless wireless
+sensor sensor
+scheduler scheduler
+softwareorganization softwareorganization
+interpreter interpreter
+quality quality
+softwarenotations softwarenotations
+paradigm paradigm
+repository repository
+softwaredevelopment softwaredevelopment
+construction construction
+deployment deployment
+maintenance maintenance
+team team
+theory theory theory theory theory theory
+ofcomputing ofcomputing
+stochastic stochastic
+automaton automata
+computability computability
+logic logic
+semantics semantics
+algorithmic algorithmic
+randomized randomized
+geometry geometry
+mathematicsof mathematicsof
+discrete discrete
+mathematics mathematics mathematics
+probability probability
+statistic statistics statistics
+mathematical mathematical mathematical
+numerical numerical
+theoretical theoretical
+informationsystems informationsystems
+database database databases
+social social social social
+geographic geographic
+decision decision
+mining mining
+marketing marketing
+wide wide
+retrieval retrieval
+cryptography cryptography
+hacker hacker
+securityservices securityservices
+intrusion intrusion
+detection detection
+centeredcomputing centeredcomputing
+augmented augmented
+reality reality reality
+ubiquitous ubiquitous
+visualization visualization
+accessibility accessibility
+parallel parallel
+multithreading multithreading
+multiprocessing multiprocessing
+artificialintelligence artificialintelligence
+intelligence intelligence
+natural natural
+knowledge knowledge
+representation representation
+reasoning reasoning
+vision vision
+automated automated
+planning planning
+methodology methodology
+philosophy philosophy
+machinelearning machinelearning
+supervised supervised
+unsupervised unsupervised
+reinforcement reinforcement
+cross cross
+validation validation
+graphic graphics graphics
+animation animation
+rendering rendering
+photograph photograph
+manipulation manipulation
+compression compression
+appliedcomputing appliedcomputing
+quantum quantum
+commerce commerce
+physic physics
+chemistry chemistry
+biology biology
+differentiable differentiable
+healthcare healthcare
+cyberwarfare cyberwarfare
+voting voting
+document document
+outline outline
+internationalgndfastnationalunited internationalgndfastnationalunited
+statesfrancebnf statesfrancebnf
+datajapanczech datajapanczech
+republicisraelotheryale republicisraelotheryale
+lux lux
+en en
+w w
+php php
+title title
+oldid oldid
+systemshidden systemshidden
+periodical periodical
+ignoredharv ignoredharv
+errorsarticles errorsarticles
+descriptionshort descriptionshort
+description description
+match matches
+wikidatawikipedia wikidatawikipedia
+semi semi
+vandalismwikipedia vandalismwikipedia
+indefinitely indefinitely
+pagesuse pagesuse
+dmy dmy
+date dates
+containing containing containing containing
+dated dated dated dated
+statement statements statements statement
+statementsarticles statementsarticles
+expandedarticles expandedarticles
+wikidata wikidata
+last last
+edited edited
+utc utc
+creative creative
+attribution attribution
+sharealike sharealike
+apply apply
+site site
+agree agree
+privacy privacy privacy
+policy policy policy
+registered registered
+trademark trademark
+foundation foundation
+inc inc
+profit profit
+disclaimer disclaimers
+contact contact contacts
+conduct conduct
+cookie cookie
+view view
+topic topic

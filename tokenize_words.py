@@ -1,64 +1,61 @@
 import os
 import re
-from bs4 import BeautifulSoup
+import ssl
+from bs4 import BeautifulSoup  # pip install beautifulsoup4
+import nltk
+from nltk.stem import WordNetLemmatizer
 
+# Fix SSL certificate issue on macOS
+try:
+    _create_unverified_https_context = ssl._create_unverified_context
+except AttributeError:
+    pass
+else:
+    ssl._create_default_https_context = _create_unverified_https_context
 
-STOPWORDS = {
-    "i", "me", "my", "myself", "we", "our", "ours", "ourselves",
-    "you", "your", "yours", "yourself", "yourselves",
-    "he", "him", "his", "himself", "she", "her", "hers", "herself",
-    "it", "its", "itself", "they", "them", "their", "theirs", "themselves",
-    "what", "which", "who", "whom", "this", "that", "these", "those",
-    "am", "is", "are", "was", "were", "be", "been", "being",
-    "have", "has", "had", "having", "do", "does", "did", "doing",
-    "a", "an", "the", "and", "but", "if", "or", "because", "as",
-    "until", "while", "of", "at", "by", "for", "with", "about",
-    "against", "between", "into", "through", "during", "before",
-    "after", "above", "below", "to", "from", "up", "down", "in",
-    "out", "on", "off", "over", "under", "again", "further", "then",
-    "once", "here", "there", "when", "where", "why", "how", "all",
-    "any", "both", "each", "few", "more", "most", "other", "some",
-    "such", "no", "nor", "not", "only", "own", "same", "so", "than",
-    "too", "very", "s", "t", "can", "will", "just", "don", "should",
-    "now"
-}
+# Download NLTK resources
+nltk.download('wordnet')
+nltk.download('omw-1.4')
 
-folder = "text-files"  
-all_tokens = set()
-lemma_dict = {}
+# Folders
+PAGES_FOLDER = "pages"         # where your HTML pages are
+OUTPUT_FOLDER = "text-files"   # where token and lemma files will be saved
+os.makedirs(OUTPUT_FOLDER, exist_ok=True)
 
+lemmatizer = WordNetLemmatizer()
 
-noise_pattern = re.compile(r'\d')
-
-for filename in os.listdir(folder):
-    if not filename.endswith((".html", ".txt")):
+# Process each page
+for filename in os.listdir(PAGES_FOLDER):
+    page_path = os.path.join(PAGES_FOLDER, filename)
+    if not os.path.isfile(page_path):
         continue
-    filepath = os.path.join(folder, filename)
-    with open(filepath, "r", encoding="utf-8") as f:
+
+    with open(page_path, "r", encoding="utf-8", errors="ignore") as f:
         html = f.read()
-    soup = BeautifulSoup(html, "html.parser")
-    text = soup.get_text()
-    words = re.findall(r'\b[a-zA-Z]+\b', text)  
 
-    for word in words:
-        word = word.lower()
-        if word in STOPWORDS or noise_pattern.search(word):
-            continue
-        all_tokens.add(word)
-        lemma = word.rstrip("s") 
-        if lemma not in lemma_dict:
-            lemma_dict[lemma] = []
-        lemma_dict[lemma].append(word)
+    # Remove HTML tags
+    text = BeautifulSoup(html, "html.parser").get_text()
+    text = text.lower()
 
+    # Extract tokens (words only)
+    tokens = re.findall(r"[a-z]+", text)
 
-with open("tokens.txt", "w", encoding="utf-8") as f:
-    for token in sorted(all_tokens):
-        f.write(token + "\n")
+    # Save tokens
+    tokens_file = os.path.join(OUTPUT_FOLDER, f"tokens_{filename}.txt")
+    with open(tokens_file, "w", encoding="utf-8") as f:
+        for t in tokens:
+            f.write(t + "\n")
 
+    # Lemmatize tokens and group by lemma
+    lemma_map = {}
+    for t in tokens:
+        lemma = lemmatizer.lemmatize(t)
+        lemma_map.setdefault(lemma, []).append(t)
 
-with open("lemmatized_tokens.txt", "w", encoding="utf-8") as f:
-    for lemma, tokens in sorted(lemma_dict.items()):
-        line = lemma + " " + " ".join(sorted(set(tokens)))
-        f.write(line + "\n")
+    # Save lemmas
+    lemmas_file = os.path.join(OUTPUT_FOLDER, f"lemmas_{filename}.txt")
+    with open(lemmas_file, "w", encoding="utf-8") as f:
+        for lemma, words_list in lemma_map.items():
+            f.write(lemma + " " + " ".join(words_list) + "\n")
 
-print("Tokenization and lemmatization complete!")
+print("✅ Tokenization and lemmatization complete!")
